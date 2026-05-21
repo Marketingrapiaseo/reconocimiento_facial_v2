@@ -1,0 +1,8 @@
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+.\.venv\Scripts\actívate
+
+
+pip install customtkinter pandas pillow opencv-python insightface onnxruntime openpyxl
+
+
+python -m src.gui_app
